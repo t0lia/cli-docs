@@ -1,0 +1,83 @@
+site_name: Linux CLI Tools Reference Guide
+site_description: A comprehensive guide to essential Linux command-line tools with examples, oneliners, and best practices
+site_author: apozdniakov
+
+theme:
+  name: material
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+
+nav:
+  - Home: index.md
+  - Basic Navigation & File Operations:
+      - cd - Change Directory: 01-cd.md
+      - ls - List Directory Contents: 02-ls.md
+      - pwd - Print Working Directory: 03-pwd.md
+      - cat - Concatenate and Display Files: 04-cat.md
+  - Text Processing Tools:
+      - grep - Global Regular Expression Print: 05-grep.md
+      - sed - Stream Editor: 06-sed.md
+      - awk - Pattern Scanning and Processing: 07-awk.md
+      - cut - Cut Out Selected Portions: 08-cut.md
+  - Text Transformation:
+      - tr - Translate or Delete Characters: 09-tr.md
+      - sort - Sort Lines of Text: 10-sort.md
+      - uniq - Report or Omit Repeated Lines: 11-uniq.md
+      - head & tail - Output File Parts: 12-head-tail.md
+  - System Monitoring:
+      - ps - Process Status: 13-ps.md
+      - top - Display System Tasks: 14-top.md
+      - df - Disk Free Space: 15-df.md
+      - du - Disk Usage: 16-du.md
+  - Advanced Tools:
+      - find - Search for Files: 17-find.md
+      - xargs - Build and Execute Commands: 18-xargs.md
+      - jq - JSON Processor: 19-jq.md
+      - ssh - Secure Shell: 20-ssh.md
+
+plugins:
+  - callouts
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/apozdniakov/markdown
